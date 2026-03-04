@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HBD Azka Aulia ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Quicksand', sans-serif;
+            overflow: hidden; /* Mencegah scroll berlebih saat animasi hati */
+        }
+
+        /* Background Foto */
+        .bg-photo {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            /* GANTI 'azka.jpg' dengan nama file foto yang kamu upload tadi */
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('1000032978.jpg');
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+            filter: brightness(0.9);
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Kartu Ucapan Mewah (Glassmorphism) */
+        .card {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 30px;
+            padding: 40px 30px;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+            animation: fadeIn 2s ease-out;
+            color: white;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.8rem;
+            margin: 0;
+            color: #fff;
+            text-shadow: 2px 2px 8px rgba(233, 30, 99, 0.8);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #ffd1dc;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .message {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            text-align: justify;
+            margin-bottom: 20px;
+            color: #fff;
+            background: rgba(0,0,0,0.2);
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        .footer {
+            font-style: italic;
+            font-size: 0.85rem;
+            color: #eee;
+            border-top: 1px solid rgba(255,255,255,0.3);
+            padding-top: 15px;
+        }
+
+        /* Efek Hati Bergerak */
+        .heart {
+            position: fixed;
+            top: -10%;
+            color: #ff69b4;
+            user-select: none;
+            z-index: 10;
+            animation: move linear infinite;
+        }
+
+        @keyframes move {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        /* Kue Animasi Simpel */
+        .cake-emoji {
+            font-size: 50px;
+            margin-bottom: 10px;
+            display: block;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-photo"></div>
+
+    <div class="container">
+        <div class="card">
+            <span class="cake-emoji">🎂</span>
+            <h1>Wilujeng Tepang Tahun</h1>
+            <div class="subtitle">AZKA AULIA ❤️</div>
+            
+            <div class="message">
+                Baarakallahu fii 'umrik sayang geulis cantik cinta imut pendek ♥️ 
+                semoga kamu jadi wanita anu sholehah tur berbakti ka kolot ulah jadi jalmi cengeng 
+                sing di pasihan kasabaran anu saluas laut biar apapun masalah kamu tetep sabar ya sayang.
+                <br><br>
+                Semoga semua doa doa kamu anu tahun kemarin dan tahun sekarang di kabulkan di sehatkan badan na 
+                di panjang keun umur di tambahkeun rezekina selalu di berkah keun segala jalan dan rezekina.
+                Sehat-sehat sayang ♥️
+            </div>
+
+            <div class="footer">
+                "Maaf aku teu bisa datang langsung, tapi cinta dan sayang aku tetep terjaga ko... Love you to Azka Aulia"
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+            heart.style.opacity = Math.random();
+            document.body.appendChild(heart);
+
+            setTimeout(() => { heart.remove(); }, 5000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+
+</body>
+</html>
